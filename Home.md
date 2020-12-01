@@ -12,12 +12,10 @@ console.log(arr) //['a','b','c']对象的引用属性所以push是成功的
 3、const arr = Object.freeze(['a','b']) //对象的冻结功能  
 arr.push('c')  
 console.log(arr) //报错  
-a不能被更改  
-++下划线++
+a不能被更改 
 # 第二、块级作用域
 {}  
 if(){}  
 for(){}  
 while(){}  
-++下划线++
 # 第三、解构赋值
