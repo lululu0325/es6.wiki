@@ -37,4 +37,16 @@ let {name,age,job} = {
   name:'job',  
  age:18,  
  job:'码农'  
-}  
+} 
+//方法三  
+别名定义法  
+let {name:a,age:b,job:c} = json  
+ console.log(a,b,c) //job,18,码农  
+4、给默认值  
+let [a,b,c='暂无数据'] = ['aa','bb']  console.log(c) //暂无数据  
+let [a,b,c] = ['aa','bb',undefined] console.log(c) //undefined  
+let [a,b,c='暂无数据'] = ['aa','bb',undefined] console.log(c) //暂无数据  
+let [a,b,c] = ['aa','bb',null] console.log(c) //null  
+let [a,b,c='暂无数据'] = ['aa','bb',**null**] console.log(c) //null  
+null和undefined的区别  
+如果传的是null，代表有值，就不能用默认值了
