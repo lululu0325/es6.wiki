@@ -37,7 +37,7 @@ let {name,age,job} = {
   name:'job',  
  age:18,  
  job:'码农'  
-} 
+}  
 //方法三  
 别名定义法  
 let {name:a,age:b,job:c} = json  
