@@ -43,10 +43,34 @@ let {name,age,job} = {
 let {name:a,age:b,job:c} = json  
  console.log(a,b,c) //job,18,码农  
 4、给默认值  
-let [a,b,c='暂无数据'] = ['aa','bb']  console.log(c) //暂无数据  
+let [a,b,c='默认值'] = ['aa','bb']  console.log(c) //默认值  
 let [a,b,c] = ['aa','bb',undefined] console.log(c) //undefined  
-let [a,b,c='暂无数据'] = ['aa','bb',undefined] console.log(c) //暂无数据  
+let [a,b,c='默认值'] = ['aa','bb',undefined] console.log(c) //默认值  
 let [a,b,c] = ['aa','bb',null] console.log(c) //null  
-let [a,b,c='暂无数据'] = ['aa','bb',**null**] console.log(c) //null  
+let [a,b,c='默认值'] = ['aa','bb',**null**] console.log(c) //null  
 null和undefined的区别  
-如果传的是null，代表有值，就不能用默认值了
+如果传的是null，代表有值，就不能用默认值了  
+5、交换两个数的位置  
+let a = 12  
+let b = 5  
+[a,b] = [b,a]
+console.log(a,b) // 5,12  
+6、应用  
+function getpos(){  
+ return{  
+  left:10,  
+  top:20  
+ }  
+}   
+let {left,top:t} = getpos()  
+console.log(left,t) //10，20  
+//方法二  
+function aa({a,b}){  
+  console.log(a,b) //1,2  
+}  
+aa({a:1,b:2})  
+//方法三默认值  
+function aa({a,b='默认值'}){  
+  console.log(a,b) //1,2  
+}  
+aa({a:1})  
