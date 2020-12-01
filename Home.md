@@ -19,3 +19,22 @@ if(){}
 for(){}  
 while(){}  
 # 第三、解构赋值
+1、let [a,b,c]=[12,6,0]  
+console.log(a,b,c) // 12,6,0  
+**注：**  
+左右两边，结构格式必须保持一致  
+2、let [a,[b,c]] = [12,[6,0]]
+console.log(a,b,c)//12,6,0  
+3、let json = {
+ name:'job',
+ age:18,
+ job:'码农'
+}
+let {name,age,job} = json
+console.log(name,age,job) //job,18,码农
+//方法二
+let {name,age,job} = {
+  name:'job',
+ age:18,
+ job:'码农'
+}
