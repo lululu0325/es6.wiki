@@ -126,3 +126,4 @@ str.padEnd(整个字符串的长度，填充的内容)
 let str='a'  
 let padstr='xxx'  
 console.log(str.padStart(str.length+padstr.length,padstr))  
+# 第五、函数  
