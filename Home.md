@@ -35,7 +35,7 @@ fn()
    let i='abc'  
    console.log(i)//3次abc  
 }  
-let 的变量不能重复定义，但是for循环的let是父级作用域，里面的let是局部作用域  
+let 的变量不能重复定义，但是for循环的let是父级作用域，里面的let是子级作用域  
 ****let****  
 1、const a = 12  
 a = 5  
@@ -108,3 +108,21 @@ function aa({a,b='默认值'}){
   console.log(a,b) //1,2  
 }  
 aa({a:1})  
+# 第四、字符串模板  
+``可以随意换行  
+`${}`  
+#### 字符串查找  
+str.includes(要找的东西),返回值为true/false  
+str.indexOf(要找的东西)，返回值为索引，找不到返回-1  
+#### 字符串以谁开头  
+str.startsWith(检测的内容)  
+#### 字符串以谁结尾   
+str.endsWith(检测的内容)    
+#### 字符串重复  
+str.repeat(次数)  
+#### 填充字符串  
+str.padStart(整个字符串的长度，填充的内容)  
+str.padEnd(整个字符串的长度，填充的内容)  
+let str='a'  
+let padstr='xxx'  
+console.log(str.padStart(str.length+padstr.length,padstr))  
