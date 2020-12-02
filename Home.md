@@ -31,6 +31,11 @@ function fn(){
   console.log(a)//5  
 }  
 fn()  
+6、for(let i=0;i<10;i++){  
+   let i='abc'  
+   console.log(i)//3次abc  
+}  
+let 的变量不能重复定义，但是for循环的let是父级作用域，里面的let是局部作用域  
 ****let****  
 1、const a = 12  
 a = 5  
