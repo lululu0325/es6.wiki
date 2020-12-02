@@ -4,13 +4,34 @@ let：相当于之前的var；不存在变量提升；不能重复定义变量
 const：常量，定义好了不能改变，定义后必须有值，不能后赋值，不能修改  
   
 **esg:**  
-*let*  
-if(true){  
+****let****  
+1、if(true){  
  var a = 12  
 }  
 console.log(a)//12  
-*注:*var定义的变量只在函数和全局里有作用域
-*const*
+*注:*var定义的变量只在函数和全局里有作用域  
+2、if(true){  
+ let a = 12  
+}  
+console.log(a)//a is not defined  
+3、let a=12  
+function fn(){  
+  console.log(a)//12   
+}  
+fn()  
+4、let a=12  
+function fn(){  
+  console.log(a)// a is not defined  **TDZ(暂时性死区)**  
+  let a=5  
+}  
+fn()  
+5、let a=12  
+function fn(){  
+  let a=5  
+  console.log(a)//5  
+}  
+fn()  
+****let****  
 1、const a = 12  
 a = 5  
 console.log(a) //报错不可被更改  
