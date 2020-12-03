@@ -185,3 +185,24 @@ show()
 2、没有arguments，用'...'  
 3、不能当构造函数  
 # 第六、数组  
+#### for...of..  
+1、let arr=['apple','banana','orange']   
+for(let [key,val] of arr.entries()){  
+   console.log(key,val) //0 apple...  
+}   
+#### Array.from  
+具备length就可以转化为数组   
+1、function show(){  
+  let arr=Array.from(arguments)  
+}    
+show(1,2,3,4)    
+2、let str = 'abcdef'  
+let arr = Array.from(str)  
+console.log(arr)  
+3、let json = {  
+  title:'abc',  
+  age:18,  
+  length:2  
+}   
+let arr = Array.from(json)  
+console.log(arr)  
