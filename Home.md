@@ -147,17 +147,17 @@ fn('welcome'，‘’)
 }  
 show()  
 ####扩展运算符、reset运算符  
-"..."  既可以被展开，也可以被收回成数组
+"..."  既可以被展开，也可以被收回成数组  
 1、let arr=['a','b','c']  
 console.log(arr)//['a','b','c']  
-**console.log(...arr) a,b,c  展开**
+**console.log(...arr) a,b,c  展开**  
 2、funcition show(a,b,c,d,e){  
 }  
 show(1,2,3,4,5) 
 3、funcition show(...a){ 
-  **console.log(a) //[1,2,3,4,5] 收回**
+  **console.log(a) //[1,2,3,4,5] 收回**  
 }  
-show(1,2,3,4,5)
+show(1,2,3,4,5)  
 4、funcition show(...a){ 
   console.log(a.sort()) //[1,2,5,8,9]  
 }  
