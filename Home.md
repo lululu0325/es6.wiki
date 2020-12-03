@@ -134,19 +134,19 @@ console.log(str.padStart(str.length+padstr.length,padstr))
 fn('welcome','牧马人')  
 2、function fn(a=‘欢迎’,b=‘mmr’){  
   console.log(a,b) //'welcome','mmr'  
-}  
-fn('welcome') 
-3、function fn(a=‘欢迎’,b=‘mmr’){  
-  console.log(a,b) //'welcome'  
-}  
-fn('welcome'，‘’) 
-#### 函数的参数默认已经定义了，不能再用let,const定义    
+}   
+fn('welcome')  
+3、function fn(a=‘欢迎’,b=‘mmr’){   
+  console.log(a,b) //'welcome'    
+}   
+fn('welcome'，‘’)     
+#### 函数的参数默认已经定义了，不能再用let,const定义      
 1、function show(a='默认值'){  
   let a = 18  //错误  
   console.log(a) //报错  
 }  
 show()  
-####扩展运算符、reset运算符  
+#### 扩展运算符、reset运算符  
 "..."  既可以被展开，也可以被收回成数组  
 1、let arr=['a','b','c']  
 console.log(arr)//['a','b','c']  
@@ -154,11 +154,11 @@ console.log(arr)//['a','b','c']
 2、funcition show(a,b,c,d,e){  
 }  
 show(1,2,3,4,5) 
-3、funcition show(...a){ 
+3、funcition show(...a){  
   **console.log(a) //[1,2,3,4,5] 收回**  
 }  
 show(1,2,3,4,5)  
-4、funcition show(...a){ 
-  console.log(a.sort()) //[1,2,5,8,9]  
-}  
-show(1,9,2,5,8)  
+4、funcition show(...a){  
+  console.log(a.sort()) //[1,2,5,8,9]   
+}   
+show(1,9,2,5,8)   
