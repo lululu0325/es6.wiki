@@ -114,9 +114,9 @@ aa({a:1})
 #### 字符串查找  
 str.includes(要找的东西),返回值为true/false  
 str.indexOf(要找的东西)，返回值为索引，找不到返回-1  
-#### 字符串以谁开头  
+#### 字符串是否以谁开头  
 str.startsWith(检测的内容)  
-#### 字符串以谁结尾   
+#### 字符串是否以谁结尾   
 str.endsWith(检测的内容)    
 #### 字符串重复  
 str.repeat(次数)  
