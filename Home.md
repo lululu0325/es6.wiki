@@ -153,7 +153,7 @@ console.log(arr)//['a','b','c']
 **console.log(...arr) a,b,c  展开**  
 2、funcition show(a,b,c,d,e){  
 }  
-show(1,2,3,4,5) 
+show(1,2,3,4,5)  
 3、funcition show(...a){  
   **console.log(a) //[1,2,3,4,5] 收回**  
 }  
