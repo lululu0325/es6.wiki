@@ -5,10 +5,10 @@ const：常量，定义好了不能改变，定义后必须有值，不能后赋
   
 **esg:**  
 ****let****  
-1、if(true){  
+`1、if(true){  
  var a = 12  
 }  
-console.log(a)//12  
+console.log(a)//12  `
 *注:*var定义的变量只在函数和全局里有作用域  
 2、if(true){  
  let a = 12  
