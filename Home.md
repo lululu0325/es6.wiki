@@ -243,4 +243,25 @@ console.log(arr).
    arr1.push('tomato')  
    console.log(arr1)//['apple','banana','orange','tomato']  
    console.log(arr)//['apple','banana','orange']  
-#### Object.keys()、Object.values()、Object.entries()
+#### Object.keys()、Object.values()、Object.entries()  
+1、let json={  
+     a:1,  
+     b:2,  
+     c:3  
+   }  
+  for(let key of Object.keys(json)){  
+     console.log(key) //a,b,c  
+  }  
+2、let {keys,values,entries} = Object  
+   for(let key of keys(json)){  
+      console.log(key) //a,b,c  
+   }  
+   for(let val of values(json)){  
+      console.log(val) //1,2,3  
+   }  
+   for(let item of entries(json)){  
+      console.log(item) //[a,1],[b,2],[c,3]  
+   }  
+   for(let [key,val] of entries(json)){  
+      console.log(key,val) //a,1;b,2;c,3  
+   }  
