@@ -13,24 +13,28 @@ console.log(a)//12 `
 `2、if(true){  
  let a = 12  
 }  
-console.log(a)//a is not defined </br> 
+console.log(a)//a is not defined  
+ 
 3、let a=12  
 function fn(){  
   console.log(a)//12   
 }  
-fn()  </br>
+fn()
+
 4、let a=12  
 function fn(){  
   console.log(a)// a is not defined  **TDZ(暂时性死区)**  
   let a=5  
 }  
-fn()  </br>
+fn()
+
 5、let a=12  
 function fn(){  
   let a=5  
   console.log(a)//5  
 }  
-fn() </br> 
+fn()
+
 6、for(let i=0;i<10;i++){  
    let i='abc'  
    console.log(i)//3次abc  
