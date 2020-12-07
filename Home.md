@@ -8,9 +8,10 @@ const：常量，定义好了不能改变，定义后必须有值，不能后赋
 `1、if(true){  
  var a = 12  
 }  
-console.log(a)//12  `
+console.log(a)//12 `  
+
 *注:*var定义的变量只在函数和全局里有作用域  
-2、if(true){  
+`2、if(true){  
  let a = 12  
 }  
 console.log(a)//a is not defined  
@@ -34,10 +35,10 @@ fn()
 6、for(let i=0;i<10;i++){  
    let i='abc'  
    console.log(i)//3次abc  
-}  
+} `   
 let 的变量不能重复定义，但是for循环的let是父级作用域，里面的let是子级作用域  
 ****let****  
-1、const a = 12  
+`1、const a = 12  
 a = 5  
 console.log(a) //报错不可被更改  
 2、const arr=['a','b']  
@@ -46,15 +47,15 @@ console.log(arr) //['a','b','c']对象的引用属性所以push是成功的
 3、const arr = Object.freeze(['a','b']) //对象的冻结功能  
 arr.push('c')  
 console.log(arr) //报错  
-a不能被更改 
+a不能被更改 `  
 # 第二、块级作用域
 {}  
 if(){}  
 for(){}  
 while(){}  
 # 第三、解构赋值
-1、let [a,b,c]=[12,6,0]  
-console.log(a,b,c) // 12,6,0  
+`1、let [a,b,c]=[12,6,0]  
+console.log(a,b,c) // 12,6,0   
 **注：**  
 左右两边，结构格式必须保持一致   
 2、let [a,[b,c]] = [12,[6,0]]  
@@ -107,7 +108,7 @@ aa({a:1,b:2})
 function aa({a,b='默认值'}){  
   console.log(a,b) //1,2  
 }  
-aa({a:1})  
+aa({a:1})  `  
 # 第四、字符串模板  
 ``可以随意换行  
 `${}`  
@@ -123,12 +124,12 @@ str.repeat(次数)
 #### 填充字符串  
 str.padStart(整个字符串的长度，填充的内容)  
 str.padEnd(整个字符串的长度，填充的内容)  
-let str='a'  
+`let str='a'  
 let padstr='xxx'  
-console.log(str.padStart(str.length+padstr.length,padstr))  
+console.log(str.padStart(str.length+padstr.length,padstr))`  
 # 第五、函数  
 #### 默认参数  
-1、function fn(a=‘欢迎’,b=‘mmr’){  
+`1、function fn(a=‘欢迎’,b=‘mmr’){  
   console.log(a,b) //'welcome','牧马人'  
 }  
 fn('welcome','牧马人')  
@@ -139,16 +140,17 @@ fn('welcome')
 3、function fn(a=‘欢迎’,b=‘mmr’){   
   console.log(a,b) //'welcome'    
 }   
-fn('welcome'，‘’)     
+fn('welcome'，‘’) `      
 #### 函数的参数默认已经定义了，不能再用let,const定义      
-1、function show(a='默认值'){  
+`1、function show(a='默认值'){  
   let a = 18  //错误  
   console.log(a) //报错  
 }  
-show()  
+show()  `  
+
 #### 扩展运算符、rest运算符  
 "..."  既可以被展开，也可以被收回成数组  
-1、let arr=['a','b','c']  
+`1、let arr=['a','b','c']  
 console.log(arr)//['a','b','c']  
 **console.log(...arr) a,b,c  展开**  
 2、funcition show(a,b,c,d,e){  
@@ -165,13 +167,13 @@ show(1,9,2,5,8)
 5、function show(a,b,...c){  
   console.log(a,b,c) //1,2,[3,4,5]  
 }   
-show(1,2,3,4,5)  
+show(1,2,3,4,5)  `  
 #### 箭头函数    
 "=>"  左边是参数，右边是返回值    
-1、function show(a,b){  
+`1、function show(a,b){  
   return a+b  
 }  
-show(12,5)  
+show(12,5)   
 等同于  
 **let show=(a,b)=>a+b**  
 console.log(12,5)  
@@ -179,20 +181,20 @@ console.log(12,5)
   console.log(a+b)  
   return a+b  
 }  
-show()  
+show()  `  
 注意:   
 1、this的问题，是定义函数所在的对象，不再是运行时所在的对象；  
 2、没有arguments，用'...'  
 3、不能当构造函数  
 # 第六、数组  
 #### for...of..  
-1、let arr=['apple','banana','orange']   
+`1、let arr=['apple','banana','orange']   
 for(let [key,val] of arr.entries()){  
    console.log(key,val) //0 apple...  
-}   
+}  `   
 #### Array.from  
 具备length就可以转化为数组   
-1、function show(){  
+`1、function show(){  
   let arr=Array.from(arguments)  
 }    
 show(1,2,3,4)    
@@ -205,10 +207,10 @@ console.log(arr)
   length:2  
 }   
 let arr = Array.from(json)  
-console.log(arr). 
+console.log(arr)`  
 # 第七、对象  
  #### 简介语法  
-1、let name='strive'  
+`1、let name='strive'  
    let age=18  
    let json={  
      name, //name:name,  
@@ -218,12 +220,12 @@ console.log(arr).
      }*/  不能使用箭头函数
      show(){return this.name}   
    }  
-   console.log(json.show()) //strive  
+   console.log(json.show()) //strive `   
  #### Object.is()用来比较两个值是否相等  
-1、console.log(Object.is(NaN,NaN)) //true  
-2、console.log(Object.is(+0,-0)) //false    
+`1、console.log(Object.is(NaN,NaN)) //true  
+2、console.log(Object.is(+0,-0)) //false  `    
 #### Object.assign() 可以用了复制一份对象；可以用来传默认参数 ；可以用了合并对象  
-1、let json1={a:1}   
+`1、let json1={a:1}   
    let json2={b:2}  
    let json3={c:3}  
    let json4 = Object.assign({},json1,json2,json3) //{a:1,b:2,c:3}  
@@ -242,9 +244,9 @@ console.log(arr).
    console.log(arr1)//['apple','banana','orange']  
    arr1.push('tomato')  
    console.log(arr1)//['apple','banana','orange','tomato']  
-   console.log(arr)//['apple','banana','orange']  
+   console.log(arr)//['apple','banana','orange']  `  
 #### Object.keys()、Object.values()、Object.entries()  
-1、let json={  
+`1、let json={  
      a:1,  
      b:2,  
      c:3  
@@ -264,43 +266,43 @@ console.log(arr).
    }  
    for(let [key,val] of entries(json)){  
       console.log(key,val) //a,1;b,2;c,3  
-   }  
+   }  `  
 #### 对象扩展运算(...)    
-1、let {a,b,...c} = {a:1,b:2,c:3,d:4}  
+`1、let {a,b,...c} = {a:1,b:2,c:3,d:4}  
    console.log(a,b,c) //1,2,{c:3,d:4}  
 2、let json={a:3,b:4}  
    let json2 = {...json}  
    console.log(json2) //{a:3,b:4}  
    delete json2.b  
    console.log(json2) //{a:3}  
-   console.log(json) {a:3,b:4}  
+   console.log(json) {a:3,b:4} `   
 # 第八、promise  承诺，许诺  
 作用:解决异步回调问题  
 传统方式：大部分用回调函数、事件  
-1、ajax(url,{  
+`1、ajax(url,{  
      ajax(url,{  
         ajax(url,{  
         })  
      })  
-  })  
+  })  `  
 #### 语法  
-    let promise = new Promise(function(resolve,reject){  
+    `let promise = new Promise(function(resolve,reject){  
           resolve //成功时调用  
           reject  //失败时调用  
       })  
      promise.then(res=>{  
          //成功  
-     }).catch(res=>{}) 
+     }).catch(res=>{}) `  
 #### Promise.resolve()、Promise.reject()  
-Promise.resolve('aaa') 将现有的东西转化为Promise对象，resolve成功状态;  
+`Promise.resolve('aaa') 将现有的东西转化为Promise对象，resolve成功状态;    
 Promise.reject('aaa')  将现有的东西转化为Promise对象，reject失败状态;  
 1、Promise.resolve() === new Promise(resolve=>{})  
-2、Promise.reject() === new Promise(reject=>{})  
+2、Promise.reject() === new Promise(reject=>{}) `   
 #### Promise.all()  
 把promise打包，扔到一个数组里，打包完后还是一个promise对象,必须确保所有的promise对象都是resolve成功转态  
-1、let p1 = Promise.resolve('aaa')  
+`1、let p1 = Promise.resolve('aaa')  
    let p2 = Promise.resolve('bbb')  
    let p3 = Promise.resolve('ccc')  
-   Promise.all([p1,p2,p3]).then(res=>{}).catch(err=>{})  
+   Promise.all([p1,p2,p3]).then(res=>{}).catch(err=>{}) `   
 #### Promise.race()
 只要有一个promise是resolve成功转态，就返回  
