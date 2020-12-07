@@ -205,4 +205,42 @@ console.log(arr)
   length:2  
 }   
 let arr = Array.from(json)  
-console.log(arr)  
+console.log(arr). 
+# 第七、对象  
+ #### 简介语法  
+1、let name='strive'  
+   let age=18  
+   let json={  
+     name, //name:name,  
+     age,   //age:age,  
+     /*show:function(){  
+       return this.name  
+     }*/  不能使用箭头函数
+     show(){return this.name}   
+   }  
+   console.log(json.show()) //strive  
+ #### Object.is()用来比较两个值是否相等  
+1、console.log(Object.is(NaN,NaN)) //true  
+2、console.log(Object.is(+0,-0)) //false    
+#### Object.assign() 可以用了复制一份对象；可以用来传默认参数 ；可以用了合并对象  
+1、let json1={a:1}   
+   let json2={b:2}  
+   let json3={c:3}  
+   let json4 = Object.assign({},json1,json2,json3) //{a:1,b:2,c:3}  
+2、let json2={b:2,a:2}  
+   let json4 = Object.assign({},json1,json2,json3) //{a:2,b:2,c:3} 后面对象覆盖前面的对象  
+3、function ajax(option){  
+      let default={  
+         type:'get',  
+         header:header,  
+         data:{}  
+       }  
+      let newobj = Object.assign({},default,option)  
+   }  
+4、let arr=['apple','banana','orange']  
+   let arr1 = Object.assign([],arr)  
+   console.log(arr1)//['apple','banana','orange']  
+   arr1.push('tomato')  
+   console.log(arr1)//['apple','banana','orange','tomato']  
+   console.log(arr)//['apple','banana','orange']  
+#### Object.keys()、Object.values()、Object.entries()
