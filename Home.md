@@ -274,3 +274,33 @@ console.log(arr).
    delete json2.b  
    console.log(json2) //{a:3}  
    console.log(json) {a:3,b:4}  
+# 第八、promise  承诺，许诺  
+作用:解决异步回调问题  
+传统方式：大部分用回调函数、事件  
+1、ajax(url,{  
+     ajax(url,{  
+        ajax(url,{  
+        })  
+     })  
+  })  
+#### 语法  
+    let promise = new Promise(function(resolve,reject){  
+          resolve //成功时调用  
+          reject  //失败时调用  
+      })  
+     promise.then(res=>{  
+         //成功  
+     }).catch(res=>{}) 
+#### Promise.resolve()、Promise.reject()  
+Promise.resolve('aaa') 将现有的东西转化为Promise对象，resolve成功状态;  
+Promise.reject('aaa')  将现有的东西转化为Promise对象，reject失败状态;  
+1、Promise.resolve() === new Promise(resolve=>{})  
+2、Promise.reject() === new Promise(reject=>{})  
+#### Promise.all()  
+把promise打包，扔到一个数组里，打包完后还是一个promise对象,必须确保所有的promise对象都是resolve成功转态  
+1、let p1 = Promise.resolve('aaa')  
+   let p2 = Promise.resolve('bbb')  
+   let p3 = Promise.resolve('ccc')  
+   Promise.all([p1,p2,p3]).then(res=>{}).catch(err=>{})  
+#### Promise.race()
+只要有一个promise是resolve成功转态，就返回  
