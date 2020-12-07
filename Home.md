@@ -265,3 +265,12 @@ console.log(arr).
    for(let [key,val] of entries(json)){  
       console.log(key,val) //a,1;b,2;c,3  
    }  
+#### 对象扩展运算(...)    
+1、let {a,b,...c} = {a:1,b:2,c:3,d:4}  
+   console.log(a,b,c) //1,2,{c:3,d:4}  
+2、let json={a:3,b:4}  
+   let json2 = {...json}  
+   console.log(json2) //{a:3,b:4}  
+   delete json2.b  
+   console.log(json2) //{a:3}  
+   console.log(json) {a:3,b:4}  
