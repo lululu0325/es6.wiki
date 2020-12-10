@@ -309,3 +309,4 @@ Promise.reject('aaa')  将现有的东西转化为Promise对象，reject失败�
    Promise.all([p1,p2,p3]).then(res=>{}).catch(err=>{})     
 #### Promise.race()
 只要有一个promise是resolve成功转态，就返回  
+# 第九、模块化  
