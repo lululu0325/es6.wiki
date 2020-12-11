@@ -310,3 +310,17 @@ Promise.reject('aaa')  将现有的东西转化为Promise对象，reject失败�
 #### Promise.race()
 只要有一个promise是resolve成功转态，就返回  
 # 第九、模块化  
+一、如何定义模块  
+export  
+export { 别名  
+ a as aaa,  
+ b as banana,  
+ c as cup  
+}  
+export default（用export default 定义，import 不用 {} 引入）  
+二、如何使用  
+import  可以是相对路径，也可以是绝对路径  
+import {a as aaa, b as banana, c as cup} from 'main.js'  
+import * as module from 'main.js'  
+import 有提升效果（类似于变量提升）,会自动提升到顶部，首先执行  
+# 第十、类(class)和继承  
