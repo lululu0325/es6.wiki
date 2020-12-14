@@ -227,7 +227,7 @@ console.log(arr)
  #### Object.is()用来比较两个值是否相等  
 1、console.log(Object.is(NaN,NaN)) //true  
 2、console.log(Object.is(+0,-0)) //false      
-#### Object.assign() 可以用了复制一份对象；可以用来传默认参数 ；可以用了合并对象  
+#### Object.assign() 可以用来复制一份对象；可以用来传默认参数；可以用了合并对象   
 1、let json1={a:1}   
    let json2={b:2}  
    let json3={c:3}  
