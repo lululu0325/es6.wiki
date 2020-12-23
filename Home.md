@@ -260,6 +260,12 @@ console.log(arr)
    const obj2 = Object.assign({}, obj1);  
    obj1.a.b = 2;  
    obj2.a.b // 2  
+7、// 可以实现深拷贝  
+   obj1 = { a: 0 , b: { c: 0}};   
+   let obj3 = JSON.parse(JSON.stringify(obj1));  // 此时相当于重建了对象  
+   obj1.a = 4;   
+   obj1.b.c = 4;   
+   console.log(JSON.stringify(obj3)); // { a: 0, b: { c: 0}}  
 #### Object.keys()、Object.values()、Object.entries()  
 1、let json={  
      a:1,  
