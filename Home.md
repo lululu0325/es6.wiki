@@ -247,7 +247,19 @@ console.log(arr)
    console.log(arr1)//['apple','banana','orange']  
    arr1.push('tomato')  
    console.log(arr1)//['apple','banana','orange','tomato']  
-   console.log(arr)//['apple','banana','orange']    
+   console.log(arr)//['apple','banana','orange']  
+5、const a = {  
+     en: 'Bye',  
+     de: 'Tschüss'  
+   }  
+   let b = Object.assign({}, a)  
+   b.de = 'Ciao'  
+   console.log(b.de) // Ciao  
+   console.log(a.de) // Tschüss   
+6、const obj1 = {a: {b: 1}};  
+   const obj2 = Object.assign({}, obj1);  
+   obj1.a.b = 2;  
+   obj2.a.b // 2  
 #### Object.keys()、Object.values()、Object.entries()  
 1、let json={  
      a:1,  
